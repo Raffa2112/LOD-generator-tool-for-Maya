@@ -41,5 +41,5 @@ def build_lod_menu():
 start_lod_generator()
 maya.utils.executeDeferred(build_lod_menu)
 
-print("dsfdsfdfdf!!!!!")
+
 
