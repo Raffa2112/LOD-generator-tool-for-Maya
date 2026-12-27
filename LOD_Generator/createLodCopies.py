@@ -30,8 +30,7 @@ class createLOD_Copies:
 
         # Group for placing the text 
 
-
-       #self.textGroup = cmds.group(empty=True, name=f"text_group")
+        #self.textGroup = cmds.group(empty=True, name=f"text_group")
 
         self.textPairs = []
 
@@ -200,8 +199,6 @@ class createLOD_Copies:
             # Finds out the tricount
 
             tri_count = cmds.polyEvaluate(newLodCopyName, triangle=True)
-
-
 
             print('The tricount of', newLodCopyName, 'is', tri_count)
 
