@@ -19,10 +19,6 @@ class createLOD_Copies:
         #Referance for Decimation {%} slider
 
         self.basePercentValue = cmds.floatSliderGrp("basePercentField", q=True, value=True)
-<<<<<<< Updated upstream
-
-=======
->>>>>>> Stashed changes
                                                                                                         
         print(self.basePercentValue, "self.basePercentValue")
 
@@ -34,9 +30,6 @@ class createLOD_Copies:
 
         # Group for placing the text 
 
-<<<<<<< Updated upstream
-=======
->>>>>>> Stashed changes
 
        #self.textGroup = cmds.group(empty=True, name=f"text_group")
 
@@ -319,7 +312,11 @@ class createLOD_Copies:
 
             cmds.move(0, 0, 0)
 
+
+            print("------------------------------------------------------------------------------------------")
             print("sdsad")
+            print("------------------------------------------------------------------------------------------")
+
 
             if i >= self.lodNum:
                     
