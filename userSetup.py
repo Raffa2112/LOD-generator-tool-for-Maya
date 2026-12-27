@@ -5,7 +5,7 @@ import traceback
 import maya.utils
 
 # Change path acording to plugin location :
-TOOL_PATH = r"J:\New home for projects\Module_2\LOD_GenTool\LOD_Generator_FinalTool"
+TOOL_PATH = r"J:\New home for projects\Module_2\LOD_GenTool\LOD_GenTool_Repo\LOD generator tool for Maya"
 if TOOL_PATH not in sys.path:
 
     sys.path.append(TOOL_PATH)
@@ -40,4 +40,6 @@ def build_lod_menu():
 # Run on Maya startup
 start_lod_generator()
 maya.utils.executeDeferred(build_lod_menu)
+
+print("dsfdsfdfdf!!!!!")
 
