@@ -35,17 +35,12 @@ class createLOD_Copies:
         # Group for placing the text 
 
 <<<<<<< Updated upstream
-        ########################################################
 =======
-        #######################################################
 >>>>>>> Stashed changes
 
        #self.textGroup = cmds.group(empty=True, name=f"text_group")
 
         self.textPairs = []
-
-        ########################################################
-
 
         if not self.mySelection:
 
@@ -81,13 +76,7 @@ class createLOD_Copies:
 
             print(self.lodName, "LOD name")
 
-            # Records the bounding box of selected mesh
-
-            ########################################## 
-        
-
-            print("-------------------------------------------------------------------------------------------")
-
+            # Records the bounding box of selected mesh        
             
             bbox = cmds.exactWorldBoundingBox(self.selectionAttr)
 
@@ -99,22 +88,14 @@ class createLOD_Copies:
 
             print(amountToMoveRight, "is amount to move to right")
 
-            #############################################
-
             meshWidth = bbox[3] - bbox[0]
             referenceWidth = 32.0      # width of the crate you tuned the 0.2 text on (see note below)
             textScale = 0.2 * (meshWidth / referenceWidth)
-
-            #############################################
-
 
             #self.storeMeshBB = (tuple(bbox[:3]), tuple(bbox[3:]))
 
             #print(self.storeMeshBB)
            
-           
-            # ######################################                      
-
             # The move command bellow force moves Object to center of world
 
             cmds.move(0, 0, 0, self.selectionAttr, absolute = True)
@@ -181,9 +162,6 @@ class createLOD_Copies:
 
             self.createdLODs.append(newLodCopyName)
 
-            ############################################################
-
-
             basereductionPercent = self.basePercentValue
 
             print(basereductionPercent, "Base reduction percentage")
@@ -224,9 +202,6 @@ class createLOD_Copies:
             # Need to print the names of all the generated LODs so that I can find their
             # tricount
 
-
-            ##########
-
             print(newLodCopyName)
 
             # Finds out the tricount
@@ -236,9 +211,6 @@ class createLOD_Copies:
 
 
             print('The tricount of', newLodCopyName, 'is', tri_count)
-
-
-            ##################################################################################
 
             # bbox = cmds.exactWorldBoundingBox() 
 
@@ -267,30 +239,16 @@ class createLOD_Copies:
             cmds.scale(textScale, textScale, textScale, textMesh)
 
             self.textPairs.append((newLodCopyName, textMesh))
-            
-            
-            ################################################################################
-                                                                                                                                        
+                                                                                                                            
             
             if i >= lodNum:
                 
                 print("created total of " f"{lodNum}" " LOD's") 
-
-                ###############################################################################
-                
-
                 # Command bellow appends each created LOD in turn to the 
                 # group   
 
                 cmds.parent(self.createdLODs[::-1], self.lodGroup)
-
-
-
-                ###############################################################################  
-  
-                
-                                    
-                                                                            
+                                                             
                 selectionAttrList = cmds.ls(selection = True)
 
                 # Prints ALL of the duplicated LOD's!
@@ -343,17 +301,11 @@ class createLOD_Copies:
 
             # selects the target mesh again
 
-            cmds.select(self.selectionAttr)
-
-
-    ###################################################
-         
+            cmds.select(self.selectionAttr)         
 
     def applyLodGeneration(self, *args) :
 
-
         cmds.delete(self.textGroup)
-
 
         self.lodNum = self.lodNumMaxValue = cmds.intSliderGrp("lodSlider", query = True, value = True)
 
@@ -376,8 +328,6 @@ class createLOD_Copies:
                     cmds.select(clear = True)
 
                     return
-
-                    
-
+                
 createLOD_Copies()
 
