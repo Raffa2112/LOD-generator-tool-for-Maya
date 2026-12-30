@@ -76,6 +76,7 @@ To uninstall, close Maya and delete the `LOD_Generator` folder and `userSetup.py
 ## ⚡ Plans for Future Improvement
 
 - Batch processing for several models.
+- Saving custom slider presets.
 - FBX export for game engines.
 - Clearer error messages in the tool window.
 
